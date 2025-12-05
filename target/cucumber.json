@@ -1,0 +1,84 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-12-05T11:36:04.684Z",
+        "line": 3,
+        "name": "Automobile page Enter the values",
+        "description": "",
+        "id": "automobile-page-enter-the-valid-information;automobile-page-enter-the-values",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 9418653400,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user in automobile page",
+            "match": {
+              "location": "steps.automobilevalid_steps.user_in_automobile_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 784000500,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "user enter the Automobile vehicle detailes",
+            "match": {
+              "location": "steps.automobilevalid_steps.user_enter_the_Automobile_vehicle_detailes()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 819001400,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Automobile insurent data",
+            "match": {
+              "location": "steps.automobilevalid_steps.automobile_insurent_data()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 625014500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "Automobile product data",
+            "match": {
+              "location": "steps.automobilevalid_steps.automobile_product_data()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 218019000,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "user navicated from Automobile to price",
+            "match": {
+              "location": "steps.automobilevalid_steps.user_navicated_from_Automobile_to_price()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Automobile page Enter the valid information",
+    "description": "",
+    "id": "automobile-page-enter-the-valid-information",
+    "keyword": "Feature",
+    "uri": "file:features/automobileValid.feature",
+    "tags": []
+  }
+]
